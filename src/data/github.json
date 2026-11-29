@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-27T17:29:41.570Z",
+  "syncedAt": "2026-11-29T16:19:23.881Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07",
@@ -8,6 +8,17 @@
     "createdAt": "2025-07-29T18:47:38Z"
   },
   "repos": [
+    {
+      "name": "portfolio",
+      "url": "https://github.com/Fckmads07/portfolio",
+      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
+      "language": "TypeScript",
+      "topics": [],
+      "homepage": "https://madhav-ramdin-portfolio.vercel.app",
+      "stars": 0,
+      "createdAt": "2026-11-23T21:16:59Z",
+      "pushedAt": "2026-11-27T17:29:42Z"
+    },
     {
       "name": "TP-transit-app",
       "url": "https://github.com/Fckmads07/TP-transit-app",
@@ -18,17 +29,6 @@
       "stars": 0,
       "createdAt": "2026-11-27T13:43:21Z",
       "pushedAt": "2026-11-27T13:47:37Z"
-    },
-    {
-      "name": "portfolio",
-      "url": "https://github.com/Fckmads07/portfolio",
-      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
-      "language": "TypeScript",
-      "topics": [],
-      "homepage": "https://madhav-ramdin-portfolio.vercel.app",
-      "stars": 0,
-      "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-11-27T03:28:49Z"
     },
     {
       "name": "Esp-32-Radio",
@@ -146,38 +146,8 @@
     }
   ],
   "contributions": {
-    "total": 257,
+    "total": 262,
     "weeks": [
-      [
-        {
-          "date": "2025-11-23",
-          "count": 0
-        },
-        {
-          "date": "2025-11-24",
-          "count": 0
-        },
-        {
-          "date": "2025-11-25",
-          "count": 0
-        },
-        {
-          "date": "2025-11-26",
-          "count": 0
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0
-        },
-        {
-          "date": "2025-11-28",
-          "count": 0
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-11-30",
@@ -1731,7 +1701,17 @@
         },
         {
           "date": "2026-11-27",
+          "count": 5
+        },
+        {
+          "date": "2026-11-28",
           "count": 1
+        }
+      ],
+      [
+        {
+          "date": "2026-11-29",
+          "count": 0
         }
       ]
     ]
