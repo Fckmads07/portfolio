@@ -32,18 +32,18 @@ const gh = (repo: string): ProjectLink => ({
 /** Featured projects, in the order of the "Featured Projects" table on the GitHub profile. */
 export const featuredProjects: Project[] = [
   {
-    slug: 'chronoalarme',
-    name: 'ChronoAlarme',
+    slug: 'radiosense',
+    name: 'RadioSense',
     repoName: 'Esp-32-Radio',
-    tagline: 'Standalone stopwatch, timer and alarm clock on an ESP32.',
+    tagline: 'A smart music player on an ESP32 that adapts to the room.',
     description:
-      'My final project for the Embedded Platform Programming course: a self-contained device written in MicroPython that works as a stopwatch, a countdown timer and an alarm clock, with its own display and real audio output.',
+      'My final project for the Embedded Platform Programming course (420-314): a standalone music player written in MicroPython. It plays melodies stored in flash on a passive buzzer, pauses itself when nobody is in the room, and turns the volume down when the lights go off.',
     highlights: [
-      'Three modes — stopwatch, timer and alarm clock — on one board',
-      '16x2 character LCD driven over I2C',
-      'I2S digital audio through a PCM5102 DAC',
+      'RTTTL melodies played as non-blocking PWM notes, with buttons and a volume knob',
+      'PIR presence sensor: standby after 60 s with nobody around, resume on return',
+      'Photoresistor night mode with hysteresis; title and volume on a 16x2 I2C LCD',
     ],
-    stack: ['MicroPython', 'ESP32', 'I2C', 'I2S'],
+    stack: ['MicroPython', 'ESP32', 'PWM', 'ADC', 'I2C'],
     category: 'Embedded',
     icon: 'cpu',
     period: 'Fall 2026',
