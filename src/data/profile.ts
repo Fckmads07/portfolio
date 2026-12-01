@@ -239,7 +239,7 @@ export const history: Milestone[] = [
   {
     date: 'Fall 2026 · Session 3',
     title: 'Down to the hardware and the network',
-    text: 'Network design in Packet Tracer (VLSM, static routing, NAT), investigating a security incident from server and DNS logs, and embedded programming with MicroPython on the ESP32.',
+    text: 'Network design in Packet Tracer (VLSM, static routing, NAT), investigating a security incident from server and DNS logs, and embedded programming with MicroPython on the ESP32, ending with RadioSense, a music player that reacts to the room.',
     tags: ['Networking', 'Security', 'ESP32'],
     current: true,
   },
