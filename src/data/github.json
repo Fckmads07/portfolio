@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-09T22:30:27.966Z",
+  "syncedAt": "2026-12-11T06:07:31.538Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07",
-    "publicRepos": 11,
+    "publicRepos": 12,
     "followers": 3,
     "createdAt": "2025-07-29T18:47:38Z"
   },
@@ -17,7 +17,18 @@
       "homepage": "https://madhav-ramdin-portfolio.vercel.app",
       "stars": 0,
       "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-07T20:49:33Z"
+      "pushedAt": "2026-12-11T06:05:32Z"
+    },
+    {
+      "name": "claude-skills",
+      "url": "https://github.com/Fckmads07/claude-skills",
+      "description": "My Claude Code skills and plugins, with install and update scripts",
+      "language": "PowerShell",
+      "topics": [],
+      "homepage": null,
+      "stars": 0,
+      "createdAt": "2026-12-11T00:43:18Z",
+      "pushedAt": "2026-12-11T01:14:44Z"
     },
     {
       "name": "Esp-32-Radio",
@@ -28,7 +39,7 @@
       "homepage": null,
       "stars": 0,
       "createdAt": "2026-11-17T14:21:25Z",
-      "pushedAt": "2026-12-04T04:00:57Z"
+      "pushedAt": "2026-12-10T14:58:41Z"
     },
     {
       "name": "TP-transit-app",
@@ -125,12 +136,12 @@
       "bytes": 180527
     },
     {
-      "name": "CSS",
-      "bytes": 116473
+      "name": "Python",
+      "bytes": 120021
     },
     {
-      "name": "Python",
-      "bytes": 111247
+      "name": "CSS",
+      "bytes": 116473
     },
     {
       "name": "TypeScript",
@@ -143,10 +154,14 @@
     {
       "name": "HTML",
       "bytes": 26965
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 8194
     }
   ],
   "contributions": {
-    "total": 293,
+    "total": 310,
     "weeks": [
       [
         {
@@ -1689,7 +1704,7 @@
         },
         {
           "date": "2026-12-01",
-          "count": 9
+          "count": 12
         },
         {
           "date": "2026-12-02",
@@ -1697,7 +1712,7 @@
         },
         {
           "date": "2026-12-03",
-          "count": 18
+          "count": 17
         },
         {
           "date": "2026-12-04",
@@ -1724,6 +1739,14 @@
         {
           "date": "2026-12-09",
           "count": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 9
+        },
+        {
+          "date": "2026-12-11",
+          "count": 6
         }
       ]
     ]
