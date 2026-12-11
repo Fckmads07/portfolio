@@ -1,5 +1,5 @@
-import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react'
 import { findTheme, THEMES, type ThemeId } from '../data/themes'
+import { useMenu } from '../hooks/useMenu'
 import './ThemeMenu.css'
 
 interface ThemeMenuProps {
@@ -9,40 +9,8 @@ interface ThemeMenuProps {
 
 /** The theme picker in the top bar. */
 export function ThemeMenu({ theme, onSelect }: ThemeMenuProps) {
-  const [open, setOpen] = useState(false)
-  const rootRef = useRef<HTMLDivElement>(null)
-  const buttonRef = useRef<HTMLButtonElement>(null)
-  const panelId = useId()
+  const { open, setOpen, rootRef, buttonRef, panelId, onPanelKeyDown } = useMenu()
   const current = findTheme(theme)
-
-  // Close on a click outside or on Escape.
-  useEffect(() => {
-    if (!open) return
-    const onPointerDown = (event: PointerEvent) => {
-      if (!rootRef.current?.contains(event.target as Node)) setOpen(false)
-    }
-    const onKeyDown = (event: globalThis.KeyboardEvent) => {
-      if (event.key !== 'Escape') return
-      setOpen(false)
-      buttonRef.current?.focus()
-    }
-    document.addEventListener('pointerdown', onPointerDown)
-    document.addEventListener('keydown', onKeyDown)
-    return () => {
-      document.removeEventListener('pointerdown', onPointerDown)
-      document.removeEventListener('keydown', onKeyDown)
-    }
-  }, [open])
-
-  // Up and down arrows move between the options.
-  const onPanelKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
-    if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return
-    event.preventDefault()
-    const options = [...event.currentTarget.querySelectorAll('button')]
-    const index = options.indexOf(document.activeElement as HTMLButtonElement)
-    const next = (index + (event.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length
-    options[next]?.focus()
-  }
 
   return (
     <div className="theme-menu" ref={rootRef}>
