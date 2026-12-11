@@ -3,19 +3,15 @@ import type { IconName } from '../icons/icons'
 export const profile = {
   name: 'Madhav Ramdin',
   firstName: 'Madhav',
-  githubHandle: 'Fckmads07',
-  title: 'Computer Science student',
   school: 'Cégep Marie-Victorin',
   program: 'DEC in Computer Science',
   semester: '3rd semester',
   location: 'Montréal, QC',
   availability: 'Open to Summer 2027 internships',
-  tagline: 'Networks, security and the systems in between.',
   intro:
     "I'm a Computer Science student at Cégep Marie-Victorin in Montréal, in the 3rd semester of my DEC. What pulls me in is networking and cybersecurity: designing networks, understanding how traffic moves through them, and learning how systems get attacked — and how to defend them.",
   /** Words cycled by the typing effect in the home hero, after "Focused on". */
   focus: ['networks.', 'cybersecurity.', 'Linux systems.', 'routing & NAT.', 'incident response.'],
-  languages: ['French', 'English'],
 }
 
 export type SocialId = 'linkedin' | 'gmail' | 'instagram' | 'github'

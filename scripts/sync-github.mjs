@@ -82,7 +82,7 @@ async function main() {
     'profile',
     async () => {
       const u = await rest(`/users/${USER}`)
-      return { login: u.login, url: u.html_url, publicRepos: u.public_repos, followers: u.followers, createdAt: u.created_at }
+      return { login: u.login, url: u.html_url }
     },
     previous.user,
   )
@@ -98,9 +98,6 @@ async function main() {
           url: r.html_url,
           description: r.description ?? '',
           language: r.language,
-          topics: r.topics ?? [],
-          homepage: r.homepage || null,
-          stars: r.stargazers_count,
           createdAt: r.created_at,
           pushedAt: r.pushed_at,
         }))

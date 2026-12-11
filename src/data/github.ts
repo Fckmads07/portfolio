@@ -9,9 +9,6 @@ export interface Repo {
   url: string
   description: string
   language: string | null
-  topics: string[]
-  homepage: string | null
-  stars: number
   createdAt: string
   pushedAt: string
 }
@@ -23,7 +20,7 @@ export interface ContributionDay {
 
 export const github = snapshot as {
   syncedAt: string
-  user: { login: string; url: string; publicRepos: number; followers: number; createdAt: string }
+  user: { login: string; url: string }
   repos: Repo[]
   languages: { name: string; bytes: number }[]
   contributions: { total: number; weeks: ContributionDay[][] }
