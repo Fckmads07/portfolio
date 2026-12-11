@@ -1,0 +1,42 @@
+Copyright (c) 2025-2026 Madhav Ramdin. All rights reserved.
+
+This repository and everything in it (the source code, the design, the
+text, the CV and project descriptions, and the generated data) belong to
+Madhav Ramdin.
+
+You may view this repository on GitHub. No other right is granted: you may
+not copy, modify, publish, distribute, sublicense or sell any part of it,
+or use it as the base of another site, without written permission from
+the author.
+
+To ask for permission, contact Madhav Ramdin through the links on
+https://madhav-ramdin-portfolio.vercel.app.
+
+-------------------------------------------------------------------------
+Third-party material
+-------------------------------------------------------------------------
+
+The npm dependencies (React, React Router, Vite and others) are not part
+of this licence. Each one keeps its own licence, listed in
+package-lock.json.
+
+The GitHub icon in src/icons/icons.ts comes from Lucide and is used under
+the ISC licence:
+
+  ISC License
+
+  Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as
+  part of Feather (MIT). All other copyright (c) for Lucide are held by
+  Lucide Contributors 2022.
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.

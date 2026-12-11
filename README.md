@@ -49,6 +49,14 @@ All content lives in `src/data/`:
 
 To show Instagram, set `INSTAGRAM_URL` and `INSTAGRAM_HANDLE` in `src/data/profile.ts`. Links without a URL are hidden.
 
+## Code tour
+
+New to the code? [docs/UA_ONBOARDING.md](docs/UA_ONBOARDING.md) explains where to change things, how the pieces fit together and which files to read first.
+
 ## Deploying
 
 `vercel.json` rewrites every path to `index.html`, so routes like `/projects` work on Vercel when you open them directly.
+
+## License
+
+All rights reserved. You may look at the code on GitHub, but not copy, reuse or republish it without my permission. See [LICENSE](LICENSE), which also lists the third-party parts and their own licenses.

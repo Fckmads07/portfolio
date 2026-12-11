@@ -38,15 +38,7 @@ export function Footer() {
           GitHub data synced {formatDate(github.syncedAt)}, automatically every two days.
         </p>
         <p className="footer__note">
-          © {YEAR} {profile.name}. Built with React, TypeScript and Vite. Look inspired by{' '}
-          <a className="footer__link" href="https://germanviter.github.io/" target="_blank" rel="noreferrer">
-            German Viter's site
-          </a>{' '}
-          and{' '}
-          <a className="footer__link" href="https://omarchy.org" target="_blank" rel="noreferrer">
-            Omarchy
-          </a>
-          .
+          © {YEAR} {profile.name}. Built with React, TypeScript and Vite.
         </p>
       </div>
     </footer>
