@@ -178,7 +178,7 @@ function Scan() {
 function Live() {
   const last = repos[0]
   const tiles = [
-    { value: String(github.user.publicRepos), label: 'Public repos', text: `on github.com/${github.user.login}` },
+    { value: String(github.repos.length), label: 'Public repos', text: `on github.com/${github.user.login}` },
     {
       value: String(github.contributions.total),
       label: 'Contributions',

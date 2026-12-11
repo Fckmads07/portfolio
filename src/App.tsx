@@ -26,7 +26,13 @@ function useRouteEffects() {
   useEffect(() => {
     document.title = titles[pathname] ?? 'Not found · Madhav Ramdin'
     if (hash) {
-      const el = document.getElementById(decodeURIComponent(hash.slice(1)))
+      let id = hash.slice(1)
+      try {
+        id = decodeURIComponent(id)
+      } catch {
+        // A malformed hash like "#%" would crash the whole app; use it as written.
+      }
+      const el = document.getElementById(id)
       if (el) {
         el.scrollIntoView({ block: 'start' })
         return
