@@ -25,3 +25,6 @@ dist-ssr
 
 .vercel
 .env*
+
+# Understand-Anything knowledge graph (local only)
+.ua/
