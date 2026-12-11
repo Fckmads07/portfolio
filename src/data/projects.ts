@@ -148,47 +148,14 @@ export const featuredProjects: Project[] = [
   },
 ]
 
-/** Smaller public projects. */
-export const otherProjects: Project[] = [
-  {
-    slug: 'exploration-monde',
-    name: 'Explore le Monde',
-    repoName: 'Exploration-monde',
-    tagline: 'A travel agency landing page in HTML and CSS.',
-    description: '',
-    highlights: [],
-    stack: ['HTML', 'CSS'],
-    category: 'Web',
-    icon: 'globe',
-    period: 'Winter 2026',
-    links: [gh('Exploration-monde')],
-  },
-  {
-    slug: 'login-form',
-    name: 'Login Form',
-    repoName: 'Login-Form',
-    tagline: 'A clean login form UI built with HTML and CSS.',
-    description: '',
-    highlights: [],
-    stack: ['HTML', 'CSS'],
-    category: 'Web',
-    icon: 'shield',
-    period: 'Winter 2026',
-    links: [gh('Login-Form')],
-  },
-  {
-    slug: 'age-calculator',
-    name: 'Age Calculator',
-    repoName: 'Age_calculator',
-    tagline: 'Enter your birth date, get your age — in vanilla JavaScript.',
-    description: '',
-    highlights: [],
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    category: 'Web',
-    icon: 'clock',
-    period: 'Fall 2026',
-    links: [gh('Age_calculator')],
-  },
+/**
+ * Smaller public projects. They have no card of their own: these names and taglines
+ * replace the GitHub ones in the "every public repository" list.
+ */
+export const otherProjects: Pick<Project, 'repoName' | 'name' | 'tagline'>[] = [
+  { repoName: 'Exploration-monde', name: 'Explore le Monde', tagline: 'A travel agency landing page in HTML and CSS.' },
+  { repoName: 'Login-Form', name: 'Login Form', tagline: 'A clean login form UI built with HTML and CSS.' },
+  { repoName: 'Age_calculator', name: 'Age Calculator', tagline: 'Enter your birth date, get your age — in vanilla JavaScript.' },
 ]
 
 export interface Course {
