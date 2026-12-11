@@ -11,7 +11,8 @@ export interface Theme {
 /**
  * The OS skins, in the order the `t` key cycles through them. The colors, fonts
  * and the shell prompt for each one live in styles/theme.css.
- * A new skin's id also goes in the `known` list in index.html, or it flashes the default on load.
+ * A new skin's id also goes in the `known` list in index.html, or it flashes the default on load,
+ * and in ENTRIES in components/BootScreen.tsx, or it is missing from the boot menu.
  */
 export const THEMES = [
   { id: 'kali', name: 'Kali', note: 'blue, user session', swatch: ['#0f1218', '#4d8bf5', '#8fb6ff', '#4cd388'] },

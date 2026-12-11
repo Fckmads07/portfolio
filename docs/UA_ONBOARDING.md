@@ -28,7 +28,7 @@ A short tour of the code, written to read well on a phone. Started from the Unde
 - **The name or tagline of a small repo in the repo list:** `otherProjects` in `src/data/projects.ts`
 - **A job:** `src/data/experience.ts`
 - **A page or a menu entry:** `src/data/nav.ts`
-- **A new skin:** three places. Add it to `THEMES` in `src/data/themes.ts`, give it a block in `src/styles/theme.css`, and add its id to the `known` list in `index.html`.
+- **A new skin:** four places. Add it to `THEMES` in `src/data/themes.ts`, give it a block in `src/styles/theme.css`, add its id to the `known` list in `index.html`, and give it an entry in `ENTRIES` in `src/components/BootScreen.tsx` so it shows in the boot menu.
 - **The GitHub stats:** nowhere by hand. Run `npm run sync`, or wait for the bot.
 
 ## How it fits together
