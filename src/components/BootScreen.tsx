@@ -103,6 +103,19 @@ export function BootScreen({ theme, motionOff, onBoot }: BootScreenProps) {
     return () => window.clearTimeout(timer)
   }, [booting, lines, finish])
 
+  // Any key skips the rest of the log. Listen on window: the entry that had focus is gone by now,
+  // so key presses land on <body> and never reach the dialog's own handler.
+  useEffect(() => {
+    if (!booting) return
+    const skip = (event: globalThis.KeyboardEvent) => {
+      if (event.repeat) return
+      event.preventDefault()
+      finish(booting)
+    }
+    window.addEventListener('keydown', skip)
+    return () => window.removeEventListener('keydown', skip)
+  }, [booting, finish])
+
   const move = (index: number) => {
     const next = (index + ENTRIES.length) % ENTRIES.length
     setSelected(next)
@@ -111,12 +124,7 @@ export function BootScreen({ theme, motionOff, onBoot }: BootScreenProps) {
 
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
     setCountdown(null)
-    if (booting) {
-      // Any key skips the rest of the log.
-      event.preventDefault()
-      finish(booting)
-      return
-    }
+    if (booting) return
     if (event.key === 'ArrowDown') {
       event.preventDefault()
       move(selected + 1)

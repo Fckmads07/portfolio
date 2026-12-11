@@ -92,7 +92,7 @@ export default function Experience() {
               </dl>
             </div>
 
-            <div className="next window" aria-labelledby="next-title">
+            <section className="next window" aria-labelledby="next-title">
               <div className="window__bar">
                 <span className="state state--queued">
                   <span className="dot" aria-hidden="true" />
@@ -127,7 +127,7 @@ export default function Experience() {
                   )}
                 </div>
               </div>
-            </div>
+            </section>
           </aside>
         </div>
       </section>

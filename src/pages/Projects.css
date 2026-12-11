@@ -39,7 +39,7 @@
 
 .filter[aria-pressed='true'] {
   border-color: var(--accent);
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
   font-weight: 700;
 }
@@ -51,7 +51,6 @@
 
 .filter[aria-pressed='true'] .filter__count {
   color: inherit;
-  opacity: 0.7;
 }
 
 /* ---------- project windows ---------- */
@@ -166,7 +165,8 @@
 .listing__new {
   padding: 0 5px;
   background: var(--green);
-  color: var(--on-accent);
+  /* Dark text: white on the light green badge is under 2:1. */
+  color: var(--bg);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.05em;

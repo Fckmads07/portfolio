@@ -26,6 +26,8 @@ React 19 · TypeScript · Vite · React Router
 
 ## Run it locally
 
+Needs Node 20.19+ or 22.12+ (Vite 8's minimum; the sync workflow uses Node 24).
+
 ```bash
 npm install
 npm run dev       # dev server on http://localhost:5173
