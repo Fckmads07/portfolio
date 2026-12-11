@@ -13,6 +13,7 @@
       // Apply the saved skin and fail-safe setting before first paint, so there is no flash of the default.
       try {
         var theme = localStorage.getItem('theme')
+        // Keep in step with THEMES in src/data/themes.ts (this script runs before the bundle, so it can't import it).
         var known = ['kali', 'kali-root', 'parrot']
         if (known.indexOf(theme) !== -1) document.documentElement.dataset.theme = theme
         if (localStorage.getItem('motion') === 'off') document.documentElement.dataset.motion = 'off'
