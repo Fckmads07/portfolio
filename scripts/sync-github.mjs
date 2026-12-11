@@ -7,7 +7,8 @@
  *
  * Token: GITHUB_TOKEN or GH_TOKEN if set, otherwise the one the `gh` CLI is logged in with.
  * Without a token the REST data still works (rate-limited), but the contribution graph needs one.
- * If any part fails, the previous values in github.json are kept, so a bad sync never blanks the site.
+ * If any part fails, the previous values in github.json are kept, so a bad sync never blanks the site,
+ * and the script exits with an error, so the workflow stops before committing stale data.
  */
 import { execSync } from 'node:child_process'
 import { readFileSync, writeFileSync } from 'node:fs'
@@ -61,11 +62,14 @@ function readPrevious() {
   }
 }
 
+let failed = false
+
 /** Run one part of the sync; on failure, warn and fall back to the old value. */
 async function attempt(label, task, fallback) {
   try {
     return await task()
   } catch (error) {
+    failed = true
     console.warn(`! ${label}: ${error.message}${fallback === undefined ? '' : ' (kept the previous data)'}`)
     return fallback
   }
@@ -152,6 +156,10 @@ async function main() {
   console.log(
     `Synced ${repos.length} repos, ${languages.length} languages, ${contributions.total} contributions → src/data/github.json`,
   )
+  if (failed) {
+    console.error('Some parts failed (see the warnings above); exiting with an error so nothing gets committed.')
+    process.exitCode = 1
+  }
 }
 
 main().catch((error) => {
