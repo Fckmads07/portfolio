@@ -1,43 +1,71 @@
 {
-  "syncedAt": "2026-12-11T06:07:31.538Z",
+  "syncedAt": "2026-12-12T00:34:27.351Z",
   "user": {
     "login": "Fckmads07",
-    "url": "https://github.com/Fckmads07",
-    "publicRepos": 12,
-    "followers": 3,
-    "createdAt": "2025-07-29T18:47:38Z"
+    "url": "https://github.com/Fckmads07"
   },
   "repos": [
     {
-      "name": "portfolio",
-      "url": "https://github.com/Fckmads07/portfolio",
-      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
-      "language": "TypeScript",
-      "topics": [],
-      "homepage": "https://madhav-ramdin-portfolio.vercel.app",
-      "stars": 0,
-      "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-11T06:05:32Z"
+      "name": "CryptoTrack",
+      "url": "https://github.com/Fckmads07/CryptoTrack",
+      "description": "React + Vite app to browse, search and favorite cryptocurrencies, backed by a custom FastAPI REST API.",
+      "language": "JavaScript",
+      "createdAt": "2026-05-21T18:48:42Z",
+      "pushedAt": "2026-12-11T12:57:37Z"
     },
     {
       "name": "claude-skills",
       "url": "https://github.com/Fckmads07/claude-skills",
       "description": "My Claude Code skills and plugins, with install and update scripts",
       "language": "PowerShell",
-      "topics": [],
-      "homepage": null,
-      "stars": 0,
       "createdAt": "2026-12-11T00:43:18Z",
-      "pushedAt": "2026-12-11T01:14:44Z"
+      "pushedAt": "2026-12-11T12:36:33Z"
+    },
+    {
+      "name": "Login-Form",
+      "url": "https://github.com/Fckmads07/Login-Form",
+      "description": "Login form UI built with HTML and CSS.",
+      "language": "HTML",
+      "createdAt": "2026-02-26T17:28:17Z",
+      "pushedAt": "2026-12-11T12:36:22Z"
+    },
+    {
+      "name": "Age_calculator",
+      "url": "https://github.com/Fckmads07/Age_calculator",
+      "description": "",
+      "language": "JavaScript",
+      "createdAt": "2026-11-22T20:00:45Z",
+      "pushedAt": "2026-12-11T12:36:17Z"
+    },
+    {
+      "name": "Timer",
+      "url": "https://github.com/Fckmads07/Timer",
+      "description": "Clock, stopwatch, countdown timer and Pomodoro web app in vanilla HTML/CSS/JS, with animated backgrounds.",
+      "language": "JavaScript",
+      "createdAt": "2026-02-26T17:12:21Z",
+      "pushedAt": "2026-12-11T12:36:11Z"
+    },
+    {
+      "name": "Meme_generator",
+      "url": "https://github.com/Fckmads07/Meme_generator",
+      "description": "React + Vite meme generator using the Imgflip API: random meme templates with custom top and bottom captions.",
+      "language": "JavaScript",
+      "createdAt": "2026-05-03T17:02:44Z",
+      "pushedAt": "2026-12-11T12:36:03Z"
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/Fckmads07/portfolio",
+      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
+      "language": "TypeScript",
+      "createdAt": "2026-11-23T21:16:59Z",
+      "pushedAt": "2026-12-11T12:35:58Z"
     },
     {
       "name": "Esp-32-Radio",
       "url": "https://github.com/Fckmads07/Esp-32-Radio",
       "description": "RadioSense: smart ESP32 music player in MicroPython. RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and a 16x2 I2C LCD. Final project for 420-314, in progress.",
       "language": "Python",
-      "topics": [],
-      "homepage": null,
-      "stars": 0,
       "createdAt": "2026-11-17T14:21:25Z",
       "pushedAt": "2026-12-10T14:58:41Z"
     },
@@ -46,75 +74,14 @@
       "url": "https://github.com/Fckmads07/TP-transit-app",
       "description": "",
       "language": "Java",
-      "topics": [],
-      "homepage": null,
-      "stars": 1,
       "createdAt": "2026-11-27T13:43:21Z",
       "pushedAt": "2026-11-27T13:47:37Z"
-    },
-    {
-      "name": "Age_calculator",
-      "url": "https://github.com/Fckmads07/Age_calculator",
-      "description": "",
-      "language": "CSS",
-      "topics": [],
-      "homepage": null,
-      "stars": 0,
-      "createdAt": "2026-11-22T20:00:45Z",
-      "pushedAt": "2026-11-22T20:14:13Z"
-    },
-    {
-      "name": "Meme_generator",
-      "url": "https://github.com/Fckmads07/Meme_generator",
-      "description": "React + Vite meme generator using the Imgflip API: random meme templates with custom top and bottom captions.",
-      "language": "JavaScript",
-      "topics": [],
-      "homepage": null,
-      "stars": 0,
-      "createdAt": "2026-05-03T17:02:44Z",
-      "pushedAt": "2026-11-22T20:06:39Z"
-    },
-    {
-      "name": "Login-Form",
-      "url": "https://github.com/Fckmads07/Login-Form",
-      "description": "Login form UI built with HTML and CSS.",
-      "language": "HTML",
-      "topics": [],
-      "homepage": null,
-      "stars": 0,
-      "createdAt": "2026-02-26T17:28:17Z",
-      "pushedAt": "2026-11-22T19:21:21Z"
-    },
-    {
-      "name": "CryptoTrack",
-      "url": "https://github.com/Fckmads07/CryptoTrack",
-      "description": "React + Vite app to browse, search and favorite cryptocurrencies, backed by a custom FastAPI REST API.",
-      "language": "JavaScript",
-      "topics": [],
-      "homepage": "https://crypto-track-ljis.vercel.app",
-      "stars": 0,
-      "createdAt": "2026-05-21T18:48:42Z",
-      "pushedAt": "2026-11-19T16:56:40Z"
-    },
-    {
-      "name": "Timer",
-      "url": "https://github.com/Fckmads07/Timer",
-      "description": "Clock, stopwatch, countdown timer and Pomodoro web app in vanilla HTML/CSS/JS, with animated backgrounds.",
-      "language": "JavaScript",
-      "topics": [],
-      "homepage": null,
-      "stars": 0,
-      "createdAt": "2026-02-26T17:12:21Z",
-      "pushedAt": "2026-11-16T16:24:53Z"
     },
     {
       "name": "Programmation-De-Plateforme",
       "url": "https://github.com/Fckmads07/Programmation-De-Plateforme",
       "description": "Labs and assignments for the Embedded Platform Programming course (420-314) at Cégep Marie-Victorin: MicroPython on ESP32 (GPIO, PWM, ADC, I2C).",
       "language": "Python",
-      "topics": [],
-      "homepage": "https://cegepmv.github.io/420-314/",
-      "stars": 0,
       "createdAt": "2026-11-08T02:40:22Z",
       "pushedAt": "2026-11-11T16:03:57Z"
     },
@@ -123,9 +90,6 @@
       "url": "https://github.com/Fckmads07/Exploration-monde",
       "description": "\"Explore le Monde\", a travel agency landing page built with HTML and CSS.",
       "language": "CSS",
-      "topics": [],
-      "homepage": null,
-      "stars": 0,
       "createdAt": "2026-02-26T17:41:17Z",
       "pushedAt": "2026-03-09T03:44:58Z"
     }
@@ -137,31 +101,31 @@
     },
     {
       "name": "Python",
-      "bytes": 120021
+      "bytes": 120078
     },
     {
       "name": "CSS",
-      "bytes": 116473
+      "bytes": 94983
     },
     {
       "name": "TypeScript",
-      "bytes": 95409
+      "bytes": 94060
     },
     {
       "name": "JavaScript",
-      "bytes": 92599
+      "bytes": 68305
     },
     {
       "name": "HTML",
-      "bytes": 26965
+      "bytes": 25954
     },
     {
       "name": "PowerShell",
-      "bytes": 8194
+      "bytes": 9469
     }
   ],
   "contributions": {
-    "total": 310,
+    "total": 372,
     "weeks": [
       [
         {
@@ -1746,7 +1710,11 @@
         },
         {
           "date": "2026-12-11",
-          "count": 6
+          "count": 68
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0
         }
       ]
     ]
