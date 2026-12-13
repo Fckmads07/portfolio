@@ -1,10 +1,18 @@
 {
-  "syncedAt": "2026-12-12T00:34:27.351Z",
+  "syncedAt": "2026-12-13T22:54:41.636Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07"
   },
   "repos": [
+    {
+      "name": "portfolio",
+      "url": "https://github.com/Fckmads07/portfolio",
+      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
+      "language": "TypeScript",
+      "createdAt": "2026-11-23T21:16:59Z",
+      "pushedAt": "2026-12-12T00:34:28Z"
+    },
     {
       "name": "CryptoTrack",
       "url": "https://github.com/Fckmads07/CryptoTrack",
@@ -52,14 +60,6 @@
       "language": "JavaScript",
       "createdAt": "2026-05-03T17:02:44Z",
       "pushedAt": "2026-12-11T12:36:03Z"
-    },
-    {
-      "name": "portfolio",
-      "url": "https://github.com/Fckmads07/portfolio",
-      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
-      "language": "TypeScript",
-      "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-11T12:35:58Z"
     },
     {
       "name": "Esp-32-Radio",
@@ -125,38 +125,8 @@
     }
   ],
   "contributions": {
-    "total": 372,
+    "total": 508,
     "weeks": [
-      [
-        {
-          "date": "2025-12-07",
-          "count": 0
-        },
-        {
-          "date": "2025-12-08",
-          "count": 0
-        },
-        {
-          "date": "2025-12-09",
-          "count": 0
-        },
-        {
-          "date": "2025-12-10",
-          "count": 0
-        },
-        {
-          "date": "2025-12-11",
-          "count": 0
-        },
-        {
-          "date": "2025-12-12",
-          "count": 0
-        },
-        {
-          "date": "2025-12-13",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-12-14",
@@ -1612,7 +1582,7 @@
         },
         {
           "date": "2026-11-18",
-          "count": 1
+          "count": 5
         },
         {
           "date": "2026-11-19",
@@ -1710,11 +1680,17 @@
         },
         {
           "date": "2026-12-11",
-          "count": 68
+          "count": 79
         },
         {
           "date": "2026-12-12",
-          "count": 0
+          "count": 70
+        }
+      ],
+      [
+        {
+          "date": "2026-12-13",
+          "count": 51
         }
       ]
     ]
