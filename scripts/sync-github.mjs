@@ -15,8 +15,8 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const USER = 'Fckmads07'
-/** Repos that are not projects (the profile README). */
-const HIDDEN = new Set([USER])
+/** Repos that are not my projects: the profile README, and course starter code written by a teacher. */
+const HIDDEN = new Set([USER, 'TP-transit-app'])
 const OUT = fileURLToPath(new URL('../src/data/github.json', import.meta.url))
 
 function findToken() {
