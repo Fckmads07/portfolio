@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T04:29:13.738Z",
+  "syncedAt": "2026-12-19T13:17:55.680Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07"
@@ -11,7 +11,15 @@
       "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
       "language": "TypeScript",
       "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-17T14:25:40Z"
+      "pushedAt": "2026-12-19T04:39:47Z"
+    },
+    {
+      "name": "Exploration-monde",
+      "url": "https://github.com/Fckmads07/Exploration-monde",
+      "description": "\"Explore le Monde\", a travel agency landing page built with HTML and CSS.",
+      "language": "CSS",
+      "createdAt": "2026-02-26T17:41:17Z",
+      "pushedAt": "2026-12-19T04:38:50Z"
     },
     {
       "name": "CryptoTrack",
@@ -40,7 +48,7 @@
     {
       "name": "Age_calculator",
       "url": "https://github.com/Fckmads07/Age_calculator",
-      "description": "",
+      "description": "Small web page in vanilla HTML, CSS and JavaScript that tells you your age from your birth date, with checks for future and invalid dates.",
       "language": "JavaScript",
       "createdAt": "2026-11-22T20:00:45Z",
       "pushedAt": "2026-12-11T12:36:17Z"
@@ -64,7 +72,7 @@
     {
       "name": "Esp-32-Radio",
       "url": "https://github.com/Fckmads07/Esp-32-Radio",
-      "description": "RadioSense: smart ESP32 music player in MicroPython. RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and a 16x2 I2C LCD. Final project for 420-314, in progress.",
+      "description": "RadioSense: smart ESP32 music player in MicroPython. RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and an I2C OLED or 16x2 LCD. Final project for 420-314, in progress.",
       "language": "Python",
       "createdAt": "2026-11-17T14:21:25Z",
       "pushedAt": "2026-12-10T14:58:41Z"
@@ -76,14 +84,6 @@
       "language": "Python",
       "createdAt": "2026-11-08T02:40:22Z",
       "pushedAt": "2026-11-11T16:03:57Z"
-    },
-    {
-      "name": "Exploration-monde",
-      "url": "https://github.com/Fckmads07/Exploration-monde",
-      "description": "\"Explore le Monde\", a travel agency landing page built with HTML and CSS.",
-      "language": "CSS",
-      "createdAt": "2026-02-26T17:41:17Z",
-      "pushedAt": "2026-03-09T03:44:58Z"
     }
   ],
   "languages": [
@@ -97,15 +97,15 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 94060
+      "bytes": 94349
     },
     {
       "name": "JavaScript",
-      "bytes": 68305
+      "bytes": 68371
     },
     {
       "name": "HTML",
-      "bytes": 25954
+      "bytes": 25839
     },
     {
       "name": "PowerShell",
@@ -113,7 +113,7 @@
     }
   ],
   "contributions": {
-    "total": 554,
+    "total": 564,
     "weeks": [
       [
         {
@@ -512,11 +512,11 @@
         },
         {
           "date": "2026-03-16",
-          "count": 21
+          "count": 20
         },
         {
           "date": "2026-03-17",
-          "count": 0
+          "count": 1
         },
         {
           "date": "2026-03-18",
@@ -1522,13 +1522,13 @@
         },
         {
           "date": "2026-11-07",
-          "count": 13
+          "count": 10
         }
       ],
       [
         {
           "date": "2026-11-08",
-          "count": 0
+          "count": 3
         },
         {
           "date": "2026-11-09",
@@ -1552,13 +1552,13 @@
         },
         {
           "date": "2026-11-14",
-          "count": 40
+          "count": 39
         }
       ],
       [
         {
           "date": "2026-11-15",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-11-16",
@@ -1566,11 +1566,11 @@
         },
         {
           "date": "2026-11-17",
-          "count": 7
+          "count": 6
         },
         {
           "date": "2026-11-18",
-          "count": 4
+          "count": 5
         },
         {
           "date": "2026-11-19",
@@ -1608,11 +1608,11 @@
         },
         {
           "date": "2026-11-27",
-          "count": 6
+          "count": 5
         },
         {
           "date": "2026-11-28",
-          "count": 0
+          "count": 1
         }
       ],
       [
@@ -1664,29 +1664,29 @@
         },
         {
           "date": "2026-12-10",
-          "count": 10
+          "count": 9
         },
         {
           "date": "2026-12-11",
-          "count": 78
+          "count": 79
         },
         {
           "date": "2026-12-12",
-          "count": 74
+          "count": 70
         }
       ],
       [
         {
           "date": "2026-12-13",
-          "count": 62
+          "count": 66
         },
         {
           "date": "2026-12-14",
-          "count": 18
+          "count": 17
         },
         {
           "date": "2026-12-15",
-          "count": 11
+          "count": 12
         },
         {
           "date": "2026-12-16",
@@ -1698,6 +1698,10 @@
         },
         {
           "date": "2026-12-18",
+          "count": 10
+        },
+        {
+          "date": "2026-12-19",
           "count": 0
         }
       ]
