@@ -40,8 +40,9 @@ export const featuredProjects: Project[] = [
       'My final project for the Embedded Platform Programming course (420-314): a standalone music player written in MicroPython. It plays melodies stored in flash on a passive buzzer, pauses itself when nobody is in the room, and turns the volume down when the lights go off.',
     highlights: [
       'RTTTL melodies played as non-blocking PWM notes, with buttons and a volume knob',
-      'PIR presence sensor: standby after 60 s with nobody around, resume on return',
-      'Photoresistor night mode with hysteresis; title and volume on a 16x2 I2C LCD',
+      'PIR presence sensor: standby after 10 s with nobody around, resume on return',
+      'Photoresistor night mode with hysteresis; title and volume on an I2C OLED or 16x2 LCD',
+      'Ten tracks, from public-domain classics to tunes composed for the project; one test script per module, run on the board',
     ],
     stack: ['MicroPython', 'ESP32', 'PWM', 'ADC', 'I2C'],
     category: 'Embedded',
@@ -156,6 +157,7 @@ export const otherProjects: Pick<Project, 'repoName' | 'name' | 'tagline'>[] = [
   { repoName: 'Exploration-monde', name: 'Explore le Monde', tagline: 'A travel agency landing page in HTML and CSS.' },
   { repoName: 'Login-Form', name: 'Login Form', tagline: 'A clean login form UI built with HTML and CSS.' },
   { repoName: 'Age_calculator', name: 'Age Calculator', tagline: 'Enter your birth date, get your age — in vanilla JavaScript.' },
+  { repoName: 'claude-skills', name: 'claude-skills', tagline: 'My Claude Code setup in one repo: plugins, skills and one-command install scripts.' },
 ]
 
 export interface Course {

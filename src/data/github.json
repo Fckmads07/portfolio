@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T14:25:38.930Z",
+  "syncedAt": "2026-12-19T04:29:13.738Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07"
@@ -11,7 +11,7 @@
       "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
       "language": "TypeScript",
       "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-16T02:58:15Z"
+      "pushedAt": "2026-12-17T14:25:40Z"
     },
     {
       "name": "CryptoTrack",
@@ -70,14 +70,6 @@
       "pushedAt": "2026-12-10T14:58:41Z"
     },
     {
-      "name": "TP-transit-app",
-      "url": "https://github.com/Fckmads07/TP-transit-app",
-      "description": "",
-      "language": "Java",
-      "createdAt": "2026-11-27T13:43:21Z",
-      "pushedAt": "2026-11-27T13:47:37Z"
-    },
-    {
       "name": "Programmation-De-Plateforme",
       "url": "https://github.com/Fckmads07/Programmation-De-Plateforme",
       "description": "Labs and assignments for the Embedded Platform Programming course (420-314) at Cégep Marie-Victorin: MicroPython on ESP32 (GPIO, PWM, ADC, I2C).",
@@ -95,10 +87,6 @@
     }
   ],
   "languages": [
-    {
-      "name": "Java",
-      "bytes": 180527
-    },
     {
       "name": "Python",
       "bytes": 120078
@@ -524,11 +512,11 @@
         },
         {
           "date": "2026-03-16",
-          "count": 20
+          "count": 21
         },
         {
           "date": "2026-03-17",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-03-18",
@@ -1534,13 +1522,13 @@
         },
         {
           "date": "2026-11-07",
-          "count": 10
+          "count": 13
         }
       ],
       [
         {
           "date": "2026-11-08",
-          "count": 3
+          "count": 0
         },
         {
           "date": "2026-11-09",
@@ -1564,13 +1552,13 @@
         },
         {
           "date": "2026-11-14",
-          "count": 39
+          "count": 40
         }
       ],
       [
         {
           "date": "2026-11-15",
-          "count": 6
+          "count": 5
         },
         {
           "date": "2026-11-16",
@@ -1578,11 +1566,11 @@
         },
         {
           "date": "2026-11-17",
-          "count": 6
+          "count": 7
         },
         {
           "date": "2026-11-18",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-11-19",
@@ -1620,11 +1608,11 @@
         },
         {
           "date": "2026-11-27",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-11-28",
-          "count": 1
+          "count": 0
         }
       ],
       [
@@ -1676,29 +1664,29 @@
         },
         {
           "date": "2026-12-10",
-          "count": 9
+          "count": 10
         },
         {
           "date": "2026-12-11",
-          "count": 79
+          "count": 78
         },
         {
           "date": "2026-12-12",
-          "count": 70
+          "count": 74
         }
       ],
       [
         {
           "date": "2026-12-13",
-          "count": 66
+          "count": 62
         },
         {
           "date": "2026-12-14",
-          "count": 17
+          "count": 18
         },
         {
           "date": "2026-12-15",
-          "count": 12
+          "count": 11
         },
         {
           "date": "2026-12-16",
@@ -1706,6 +1694,10 @@
         },
         {
           "date": "2026-12-17",
+          "count": 0
+        },
+        {
+          "date": "2026-12-18",
           "count": 0
         }
       ]
