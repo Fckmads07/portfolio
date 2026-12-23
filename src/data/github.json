@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T16:55:02.961Z",
+  "syncedAt": "2026-12-23T14:56:11.803Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07"
@@ -11,15 +11,47 @@
       "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
       "language": "TypeScript",
       "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-19T13:17:56Z"
+      "pushedAt": "2026-12-23T06:56:54Z"
+    },
+    {
+      "name": "Login-Form",
+      "url": "https://github.com/Fckmads07/Login-Form",
+      "description": "Login form UI built with HTML and CSS.",
+      "language": "HTML",
+      "createdAt": "2026-02-26T17:28:17Z",
+      "pushedAt": "2026-12-23T06:52:05Z"
     },
     {
       "name": "Exploration-monde",
       "url": "https://github.com/Fckmads07/Exploration-monde",
-      "description": "\"Explore le Monde\", a travel agency landing page built with HTML and CSS.",
-      "language": "CSS",
+      "description": "\"Explore le Monde\", a travel landing page with a 3D globe showing the real day and night. HTML, CSS and WebGL, no library.",
+      "language": "JavaScript",
       "createdAt": "2026-02-26T17:41:17Z",
-      "pushedAt": "2026-12-19T04:38:50Z"
+      "pushedAt": "2026-12-23T06:48:57Z"
+    },
+    {
+      "name": "Age_calculator",
+      "url": "https://github.com/Fckmads07/Age_calculator",
+      "description": "Your age as orbits around the Sun: a 3D canvas page in vanilla JavaScript, with exact years, months and days.",
+      "language": "JavaScript",
+      "createdAt": "2026-11-22T20:00:45Z",
+      "pushedAt": "2026-12-23T06:45:28Z"
+    },
+    {
+      "name": "claude-skills",
+      "url": "https://github.com/Fckmads07/claude-skills",
+      "description": "My Claude Code skills and plugins, with install and update scripts",
+      "language": "PowerShell",
+      "createdAt": "2026-12-11T00:43:18Z",
+      "pushedAt": "2026-12-23T06:42:00Z"
+    },
+    {
+      "name": "Timer",
+      "url": "https://github.com/Fckmads07/Timer",
+      "description": "Clock, stopwatch, countdown timer and Pomodoro web app in vanilla JS, with 3D instruments made of light (WebGL, no library).",
+      "language": "JavaScript",
+      "createdAt": "2026-02-26T17:12:21Z",
+      "pushedAt": "2026-12-23T06:40:18Z"
     },
     {
       "name": "CryptoTrack",
@@ -28,38 +60,6 @@
       "language": "JavaScript",
       "createdAt": "2026-05-21T18:48:42Z",
       "pushedAt": "2026-12-11T12:57:37Z"
-    },
-    {
-      "name": "claude-skills",
-      "url": "https://github.com/Fckmads07/claude-skills",
-      "description": "My Claude Code skills and plugins, with install and update scripts",
-      "language": "PowerShell",
-      "createdAt": "2026-12-11T00:43:18Z",
-      "pushedAt": "2026-12-11T12:36:33Z"
-    },
-    {
-      "name": "Login-Form",
-      "url": "https://github.com/Fckmads07/Login-Form",
-      "description": "Login form UI built with HTML and CSS.",
-      "language": "HTML",
-      "createdAt": "2026-02-26T17:28:17Z",
-      "pushedAt": "2026-12-11T12:36:22Z"
-    },
-    {
-      "name": "Age_calculator",
-      "url": "https://github.com/Fckmads07/Age_calculator",
-      "description": "Small web page in vanilla HTML, CSS and JavaScript that tells you your age from your birth date, with checks for future and invalid dates.",
-      "language": "JavaScript",
-      "createdAt": "2026-11-22T20:00:45Z",
-      "pushedAt": "2026-12-11T12:36:17Z"
-    },
-    {
-      "name": "Timer",
-      "url": "https://github.com/Fckmads07/Timer",
-      "description": "Clock, stopwatch, countdown timer and Pomodoro web app in vanilla HTML/CSS/JS, with animated backgrounds.",
-      "language": "JavaScript",
-      "createdAt": "2026-02-26T17:12:21Z",
-      "pushedAt": "2026-12-11T12:36:11Z"
     },
     {
       "name": "Meme_generator",
@@ -72,7 +72,7 @@
     {
       "name": "Esp-32-Radio",
       "url": "https://github.com/Fckmads07/Esp-32-Radio",
-      "description": "RadioSense: smart ESP32 music player in MicroPython. RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and an I2C OLED or 16x2 LCD. Final project for 420-314, in progress.",
+      "description": "RadioSense: smart ESP32 music player in MicroPython. RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and an I2C OLED or 16x2 LCD. Finished final project for 420-314.",
       "language": "Python",
       "createdAt": "2026-11-17T14:21:25Z",
       "pushedAt": "2026-12-10T14:58:41Z"
@@ -88,32 +88,32 @@
   ],
   "languages": [
     {
+      "name": "JavaScript",
+      "bytes": 127808
+    },
+    {
       "name": "Python",
       "bytes": 120078
     },
     {
       "name": "CSS",
-      "bytes": 94983
+      "bytes": 105319
     },
     {
       "name": "TypeScript",
-      "bytes": 94349
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 68371
+      "bytes": 95622
     },
     {
       "name": "HTML",
-      "bytes": 25839
+      "bytes": 29169
     },
     {
       "name": "PowerShell",
-      "bytes": 9469
+      "bytes": 9539
     }
   ],
   "contributions": {
-    "total": 629,
+    "total": 798,
     "weeks": [
       [
         {
@@ -1672,17 +1672,25 @@
         },
         {
           "date": "2026-12-19",
-          "count": 29
+          "count": 31
         }
       ],
       [
         {
           "date": "2026-12-20",
-          "count": 31
+          "count": 45
         },
         {
           "date": "2026-12-21",
-          "count": 0
+          "count": 35
+        },
+        {
+          "date": "2026-12-22",
+          "count": 82
+        },
+        {
+          "date": "2026-12-23",
+          "count": 36
         }
       ]
     ]
