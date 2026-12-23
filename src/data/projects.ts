@@ -87,7 +87,10 @@ export const featuredProjects: Project[] = [
     category: 'Web',
     icon: 'clock',
     period: 'Winter 2026',
-    links: [gh('Timer')],
+    links: [
+      gh('Timer'),
+      { label: 'Live demo', href: 'https://fckmads07.github.io/Timer/', kind: 'demo' },
+    ],
   },
   {
     slug: 'explore-le-monde',
@@ -105,7 +108,10 @@ export const featuredProjects: Project[] = [
     category: 'Web',
     icon: 'globe',
     period: 'Winter 2026',
-    links: [gh('Exploration-monde')],
+    links: [
+      gh('Exploration-monde'),
+      { label: 'Live demo', href: 'https://fckmads07.github.io/Exploration-monde/', kind: 'demo' },
+    ],
   },
   {
     slug: 'age-calculator',
@@ -122,7 +128,10 @@ export const featuredProjects: Project[] = [
     category: 'Web',
     icon: 'sparkles',
     period: 'Winter 2026',
-    links: [gh('Age_calculator')],
+    links: [
+      gh('Age_calculator'),
+      { label: 'Live demo', href: 'https://fckmads07.github.io/Age_calculator/', kind: 'demo' },
+    ],
   },
   {
     slug: 'rpg-rest-api',
