@@ -48,7 +48,6 @@ export const featuredProjects: Project[] = [
     category: 'Embedded',
     icon: 'cpu',
     period: 'Fall 2026',
-    status: 'In progress',
     links: [gh('Esp-32-Radio')],
   },
   {
@@ -78,17 +77,52 @@ export const featuredProjects: Project[] = [
     repoName: 'Timer',
     tagline: 'Clock, stopwatch, countdown and Pomodoro in vanilla JavaScript.',
     description:
-      'A time-keeping web app with no framework and no build step. It packs an analog and digital clock with world clocks, a lap stopwatch, a countdown timer with alarms, and a Pomodoro mode — all over animated canvas backgrounds.',
+      'A time-keeping web app with no framework and no build step. It packs an analog and digital clock with world clocks, a lap stopwatch, a countdown timer with alarms, and a Pomodoro mode. In each tab, 17,000 points of light take the shape of a 3D instrument that shows the real time.',
     highlights: [
       'World clocks with day/night and time differences',
       'Web Audio chime, snooze and desktop notifications',
-      'Four animated backgrounds that react to the mouse',
+      'WebGL instruments written by hand: a tilted clock, a coil, an hourglass and a Pomodoro core',
     ],
-    stack: ['HTML', 'CSS', 'JavaScript', 'Canvas'],
+    stack: ['JavaScript', 'WebGL', 'CSS'],
     category: 'Web',
     icon: 'clock',
     period: 'Winter 2026',
     links: [gh('Timer')],
+  },
+  {
+    slug: 'explore-le-monde',
+    name: 'Explore le Monde',
+    repoName: 'Exploration-monde',
+    tagline: 'A travel page around a 3D globe with the real day and night.',
+    description:
+      'A travel agency landing page in French. Its globe, made of thousands of points, flies between Paris, Tokyo, Marrakech and Mauritius, and works out where the Sun is right now to light the day side.',
+    highlights: [
+      'WebGL globe with no library, on public-domain map data',
+      'Great-circle flights with the distance and the local time',
+      'Drag to turn it; stays still for people who ask for less motion',
+    ],
+    stack: ['JavaScript', 'WebGL', 'CSS'],
+    category: 'Web',
+    icon: 'globe',
+    period: 'Winter 2026',
+    links: [gh('Exploration-monde')],
+  },
+  {
+    slug: 'age-calculator',
+    name: 'Age Calculator',
+    repoName: 'Age_calculator',
+    tagline: 'Your age, drawn as trips around the Sun.',
+    description:
+      'Enter your birth date and a 3D spiral grows around the Sun: one orbit for each year, one colour for each decade. It also gives the exact months and days, and the days left until your next birthday.',
+    highlights: [
+      '3D projection written by hand on a 2D canvas',
+      'Date logic checked on thousands of dates, February 29 births included',
+    ],
+    stack: ['JavaScript', 'Canvas', 'CSS'],
+    category: 'Web',
+    icon: 'sparkles',
+    period: 'Winter 2026',
+    links: [gh('Age_calculator')],
   },
   {
     slug: 'rpg-rest-api',
@@ -154,9 +188,7 @@ export const featuredProjects: Project[] = [
  * replace the GitHub ones in the "every public repository" list.
  */
 export const otherProjects: Pick<Project, 'repoName' | 'name' | 'tagline'>[] = [
-  { repoName: 'Exploration-monde', name: 'Explore le Monde', tagline: 'A travel agency landing page in HTML and CSS.' },
   { repoName: 'Login-Form', name: 'Login Form', tagline: 'A clean login form UI built with HTML and CSS.' },
-  { repoName: 'Age_calculator', name: 'Age Calculator', tagline: 'Enter your birth date, get your age — in vanilla JavaScript.' },
   { repoName: 'claude-skills', name: 'claude-skills', tagline: 'My Claude Code setup in one repo: plugins, skills and one-command install scripts.' },
 ]
 
