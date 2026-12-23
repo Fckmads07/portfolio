@@ -21,6 +21,8 @@ export interface Project {
   period: string
   status?: 'In progress'
   links: ProjectLink[]
+  /** A live view of the project, shown in its window. */
+  embed?: string
 }
 
 const gh = (repo: string): ProjectLink => ({
@@ -96,15 +98,15 @@ export const featuredProjects: Project[] = [
     slug: 'explore-le-monde',
     name: 'Explore le Monde',
     repoName: 'Exploration-monde',
-    tagline: 'A travel page around a 3D globe with the real day and night.',
+    tagline: 'A glass globe to visit every country under its real sky.',
     description:
-      'A travel agency landing page in French. Its globe, made of thousands of points, flies between Paris, Tokyo, Marrakech and Mauritius, and works out where the Sun is right now to light the day side.',
+      'A React app in French about 247 countries and territories. The page takes the sky of the country you look at, worked out from where the Sun is right now, and its name shows through the glass of the globe.',
     highlights: [
-      'WebGL globe with no library, on public-domain map data',
-      'Great-circle flights with the distance and the local time',
-      'Drag to turn it; stays still for people who ask for less motion',
+      'Three.js glass globe, with country shapes computed ahead of time so it opens fast',
+      '808 places with photos, live weather and local time from open data',
+      'A passport where every country has its own stamp',
     ],
-    stack: ['JavaScript', 'WebGL', 'CSS'],
+    stack: ['React', 'TypeScript', 'Three.js', 'Vite'],
     category: 'Web',
     icon: 'globe',
     period: 'Winter 2026',
@@ -112,6 +114,7 @@ export const featuredProjects: Project[] = [
       gh('Exploration-monde'),
       { label: 'Live demo', href: 'https://fckmads07.github.io/Exploration-monde/', kind: 'demo' },
     ],
+    embed: 'https://fckmads07.github.io/Exploration-monde/?integre',
   },
   {
     slug: 'age-calculator',

@@ -82,6 +82,14 @@
   font-size: 13px;
 }
 
+.project__embed {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #0a1030;
+}
+
 .project__desc {
   font-size: 14px;
 }

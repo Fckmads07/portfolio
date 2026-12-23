@@ -102,6 +102,16 @@ function ProjectWindow({ project }: { project: Project }) {
           </div>
         </div>
 
+        {project.embed && (
+          <iframe
+            className="project__embed"
+            src={project.embed}
+            title={`${project.name}, live`}
+            loading="lazy"
+            sandbox="allow-scripts allow-same-origin allow-popups"
+          />
+        )}
+
         {project.description && <p className="project__desc">{project.description}</p>}
 
         {project.highlights.length > 0 && (
