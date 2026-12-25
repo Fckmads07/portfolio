@@ -1,17 +1,65 @@
 {
-  "syncedAt": "2026-12-23T14:56:11.803Z",
+  "syncedAt": "2026-12-25T14:49:50.940Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07"
   },
   "repos": [
     {
+      "name": "CryptoTrack",
+      "url": "https://github.com/Fckmads07/CryptoTrack",
+      "description": "React + Vite app to browse, search and favorite cryptocurrencies, backed by a custom FastAPI REST API.",
+      "language": "JavaScript",
+      "createdAt": "2026-05-21T18:48:42Z",
+      "pushedAt": "2026-12-25T06:26:28Z"
+    },
+    {
+      "name": "Meme_generator",
+      "url": "https://github.com/Fckmads07/Meme_generator",
+      "description": "React + Vite meme generator using the Imgflip API: random meme templates with custom top and bottom captions.",
+      "language": "JavaScript",
+      "createdAt": "2026-05-03T17:02:44Z",
+      "pushedAt": "2026-12-25T06:22:44Z"
+    },
+    {
+      "name": "claude-skills",
+      "url": "https://github.com/Fckmads07/claude-skills",
+      "description": "My Claude Code skills and plugins, with install and update scripts",
+      "language": "PowerShell",
+      "createdAt": "2026-12-11T00:43:18Z",
+      "pushedAt": "2026-12-25T04:33:59Z"
+    },
+    {
       "name": "portfolio",
       "url": "https://github.com/Fckmads07/portfolio",
       "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
       "language": "TypeScript",
       "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-23T06:56:54Z"
+      "pushedAt": "2026-12-23T20:17:38Z"
+    },
+    {
+      "name": "Exploration-monde",
+      "url": "https://github.com/Fckmads07/Exploration-monde",
+      "description": "A glass globe to visit 247 countries and territories under their real sky, in French. React, TypeScript and Three.js.",
+      "language": "TypeScript",
+      "createdAt": "2026-02-26T17:41:17Z",
+      "pushedAt": "2026-12-23T20:14:30Z"
+    },
+    {
+      "name": "Age_calculator",
+      "url": "https://github.com/Fckmads07/Age_calculator",
+      "description": "Your age as orbits around the Sun: a 3D canvas page in vanilla JavaScript, with exact years, months and days.",
+      "language": "JavaScript",
+      "createdAt": "2026-11-22T20:00:45Z",
+      "pushedAt": "2026-12-23T19:30:07Z"
+    },
+    {
+      "name": "Timer",
+      "url": "https://github.com/Fckmads07/Timer",
+      "description": "Clock, stopwatch, countdown timer and Pomodoro web app in vanilla JS, with 3D instruments made of light (WebGL, no library).",
+      "language": "JavaScript",
+      "createdAt": "2026-02-26T17:12:21Z",
+      "pushedAt": "2026-12-23T19:30:02Z"
     },
     {
       "name": "Login-Form",
@@ -20,54 +68,6 @@
       "language": "HTML",
       "createdAt": "2026-02-26T17:28:17Z",
       "pushedAt": "2026-12-23T06:52:05Z"
-    },
-    {
-      "name": "Exploration-monde",
-      "url": "https://github.com/Fckmads07/Exploration-monde",
-      "description": "\"Explore le Monde\", a travel landing page with a 3D globe showing the real day and night. HTML, CSS and WebGL, no library.",
-      "language": "JavaScript",
-      "createdAt": "2026-02-26T17:41:17Z",
-      "pushedAt": "2026-12-23T06:48:57Z"
-    },
-    {
-      "name": "Age_calculator",
-      "url": "https://github.com/Fckmads07/Age_calculator",
-      "description": "Your age as orbits around the Sun: a 3D canvas page in vanilla JavaScript, with exact years, months and days.",
-      "language": "JavaScript",
-      "createdAt": "2026-11-22T20:00:45Z",
-      "pushedAt": "2026-12-23T06:45:28Z"
-    },
-    {
-      "name": "claude-skills",
-      "url": "https://github.com/Fckmads07/claude-skills",
-      "description": "My Claude Code skills and plugins, with install and update scripts",
-      "language": "PowerShell",
-      "createdAt": "2026-12-11T00:43:18Z",
-      "pushedAt": "2026-12-23T06:42:00Z"
-    },
-    {
-      "name": "Timer",
-      "url": "https://github.com/Fckmads07/Timer",
-      "description": "Clock, stopwatch, countdown timer and Pomodoro web app in vanilla JS, with 3D instruments made of light (WebGL, no library).",
-      "language": "JavaScript",
-      "createdAt": "2026-02-26T17:12:21Z",
-      "pushedAt": "2026-12-23T06:40:18Z"
-    },
-    {
-      "name": "CryptoTrack",
-      "url": "https://github.com/Fckmads07/CryptoTrack",
-      "description": "React + Vite app to browse, search and favorite cryptocurrencies, backed by a custom FastAPI REST API.",
-      "language": "JavaScript",
-      "createdAt": "2026-05-21T18:48:42Z",
-      "pushedAt": "2026-12-11T12:57:37Z"
-    },
-    {
-      "name": "Meme_generator",
-      "url": "https://github.com/Fckmads07/Meme_generator",
-      "description": "React + Vite meme generator using the Imgflip API: random meme templates with custom top and bottom captions.",
-      "language": "JavaScript",
-      "createdAt": "2026-05-03T17:02:44Z",
-      "pushedAt": "2026-12-11T12:36:03Z"
     },
     {
       "name": "Esp-32-Radio",
@@ -88,8 +88,12 @@
   ],
   "languages": [
     {
+      "name": "TypeScript",
+      "bytes": 141558
+    },
+    {
       "name": "JavaScript",
-      "bytes": 127808
+      "bytes": 120587
     },
     {
       "name": "Python",
@@ -97,15 +101,11 @@
     },
     {
       "name": "CSS",
-      "bytes": 105319
-    },
-    {
-      "name": "TypeScript",
-      "bytes": 95622
+      "bytes": 110886
     },
     {
       "name": "HTML",
-      "bytes": 29169
+      "bytes": 29236
     },
     {
       "name": "PowerShell",
@@ -113,7 +113,7 @@
     }
   ],
   "contributions": {
-    "total": 798,
+    "total": 834,
     "weeks": [
       [
         {
@@ -1690,7 +1690,15 @@
         },
         {
           "date": "2026-12-23",
-          "count": 36
+          "count": 60
+        },
+        {
+          "date": "2026-12-24",
+          "count": 4
+        },
+        {
+          "date": "2026-12-25",
+          "count": 8
         }
       ]
     ]
