@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T14:49:50.940Z",
+  "syncedAt": "2026-12-27T14:37:49.923Z",
   "user": {
     "login": "Fckmads07",
     "url": "https://github.com/Fckmads07"
@@ -11,7 +11,23 @@
       "description": "React + Vite app to browse, search and favorite cryptocurrencies, backed by a custom FastAPI REST API.",
       "language": "JavaScript",
       "createdAt": "2026-05-21T18:48:42Z",
-      "pushedAt": "2026-12-25T06:26:28Z"
+      "pushedAt": "2026-12-25T16:11:29Z"
+    },
+    {
+      "name": "Login-Form",
+      "url": "https://github.com/Fckmads07/Login-Form",
+      "description": "Login form UI built with HTML and CSS.",
+      "language": "HTML",
+      "createdAt": "2026-02-26T17:28:17Z",
+      "pushedAt": "2026-12-25T15:49:33Z"
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/Fckmads07/portfolio",
+      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
+      "language": "TypeScript",
+      "createdAt": "2026-11-23T21:16:59Z",
+      "pushedAt": "2026-12-25T14:49:52Z"
     },
     {
       "name": "Meme_generator",
@@ -28,14 +44,6 @@
       "language": "PowerShell",
       "createdAt": "2026-12-11T00:43:18Z",
       "pushedAt": "2026-12-25T04:33:59Z"
-    },
-    {
-      "name": "portfolio",
-      "url": "https://github.com/Fckmads07/portfolio",
-      "description": "My networking & cybersecurity portfolio, built with React, TypeScript and Vite. GitHub data syncs automatically every two days.",
-      "language": "TypeScript",
-      "createdAt": "2026-11-23T21:16:59Z",
-      "pushedAt": "2026-12-23T20:17:38Z"
     },
     {
       "name": "Exploration-monde",
@@ -62,14 +70,6 @@
       "pushedAt": "2026-12-23T19:30:02Z"
     },
     {
-      "name": "Login-Form",
-      "url": "https://github.com/Fckmads07/Login-Form",
-      "description": "Login form UI built with HTML and CSS.",
-      "language": "HTML",
-      "createdAt": "2026-02-26T17:28:17Z",
-      "pushedAt": "2026-12-23T06:52:05Z"
-    },
-    {
       "name": "Esp-32-Radio",
       "url": "https://github.com/Fckmads07/Esp-32-Radio",
       "description": "RadioSense: smart ESP32 music player in MicroPython. RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and an I2C OLED or 16x2 LCD. Finished final project for 420-314.",
@@ -92,20 +92,20 @@
       "bytes": 141558
     },
     {
-      "name": "JavaScript",
-      "bytes": 120587
+      "name": "Python",
+      "bytes": 123902
     },
     {
-      "name": "Python",
-      "bytes": 120078
+      "name": "JavaScript",
+      "bytes": 120586
     },
     {
       "name": "CSS",
-      "bytes": 110886
+      "bytes": 98683
     },
     {
       "name": "HTML",
-      "bytes": 29236
+      "bytes": 29320
     },
     {
       "name": "PowerShell",
@@ -113,38 +113,8 @@
     }
   ],
   "contributions": {
-    "total": 834,
+    "total": 949,
     "weeks": [
-      [
-        {
-          "date": "2025-12-21",
-          "count": 0
-        },
-        {
-          "date": "2025-12-22",
-          "count": 0
-        },
-        {
-          "date": "2025-12-23",
-          "count": 0
-        },
-        {
-          "date": "2025-12-24",
-          "count": 0
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0
-        },
-        {
-          "date": "2025-12-26",
-          "count": 0
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-12-28",
@@ -1690,7 +1660,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 60
+          "count": 63
         },
         {
           "date": "2026-12-24",
@@ -1698,7 +1668,17 @@
         },
         {
           "date": "2026-12-25",
-          "count": 8
+          "count": 61
+        },
+        {
+          "date": "2026-12-26",
+          "count": 47
+        }
+      ],
+      [
+        {
+          "date": "2026-12-27",
+          "count": 12
         }
       ]
     ]
