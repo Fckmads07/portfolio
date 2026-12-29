@@ -135,7 +135,7 @@ function ProjectWindow({ project }: { project: Project }) {
           <span className="project__period">{repo ? `pushed ${ago(repo.pushedAt)}` : project.period}</span>
           <span className="project__links">
             {project.links.length === 0 ? (
-              <span className="project__private">repo coming soon</span>
+              <span className="project__private">{project.isPrivate ? 'private repo' : 'repo coming soon'}</span>
             ) : (
               project.links.map((link) => (
                 <a
