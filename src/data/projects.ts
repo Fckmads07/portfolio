@@ -1,6 +1,6 @@
 import type { IconName } from '../icons/icons'
 
-export type Category = 'Embedded' | 'Full-stack' | 'Backend' | 'Web'
+export type Category = 'Infrastructure' | 'Embedded' | 'Full-stack' | 'Backend' | 'Web'
 
 export interface ProjectLink {
   label: string
@@ -20,6 +20,8 @@ export interface Project {
   icon: IconName
   period: string
   status?: 'In progress'
+  /** The repository stays private: say so instead of "coming soon". */
+  isPrivate?: boolean
   links: ProjectLink[]
   /** A live view of the project, shown in its window. */
   embed?: string
@@ -33,6 +35,26 @@ const gh = (repo: string): ProjectLink => ({
 
 /** Featured projects, in the order of the "Featured Projects" table on the GitHub profile. */
 export const featuredProjects: Project[] = [
+  {
+    slug: 'home-lab',
+    name: 'Home Lab',
+    tagline: 'My own server at home, and the private dashboard I run it with.',
+    description:
+      'A Proxmox server that runs my virtual machines and containers, which I reach over a private Tailscale network. On it runs a web app I am building to watch over it: machine status, backups, containers and security alerts, on my phone too.',
+    highlights: [
+      'Private access only: over Tailscale, with passkey login',
+      'Wazuh collects security events from the machines',
+      'Automatic backups, and a restore test: the app came back healthy from its backup on an isolated VM',
+      'Least privilege: the dashboard reads the server with a read-only account',
+    ],
+    stack: ['Proxmox', 'Linux', 'Docker', 'Tailscale', 'Wazuh', 'React', 'FastAPI', 'PostgreSQL'],
+    category: 'Infrastructure',
+    icon: 'server',
+    period: 'Fall 2026',
+    status: 'In progress',
+    isPrivate: true,
+    links: [],
+  },
   {
     slug: 'radiosense',
     name: 'RadioSense',
@@ -260,10 +282,11 @@ export const coursework: Course[] = [
   },
 ]
 
-export const categories: ('All' | Category)[] = ['All', 'Embedded', 'Full-stack', 'Backend', 'Web']
+export const categories: ('All' | Category)[] = ['All', 'Infrastructure', 'Embedded', 'Full-stack', 'Backend', 'Web']
 
 /** Palette slot for each category's label and dot. */
 export const categoryHue: Record<Category, string> = {
+  Infrastructure: 'cyan',
   Embedded: 'green',
   'Full-stack': 'mauve',
   Backend: 'yellow',
